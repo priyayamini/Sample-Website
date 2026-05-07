@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome Onboard - 23rd March Associates</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #eef2f7, #d9e4f5);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            color: #1f3c88;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background-color: #1f3c88;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        .associates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .associate-card {
+            background: #f8fbff;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+            border: 1px solid #dbe7ff;
+        }
+
+        .associate-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            background-color: #1f3c88;
+            color: white;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .associate-name {
+            font-size: 20px;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 8px;
+        }
+
+        .associate-role {
+            color: #666;
+            font-size: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Welcome Onboard</h1>
+            <p>23rd March Associates</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="associates-grid">
+
+            <div class="associate-card">
+                <div class="avatar">YK</div>
+                <div class="associate-name">Yaminipriya K</div>
+                <div class="associate-role">Python + CSP</div>
+            </div>
+
+            <div class="associate-card">
+                <div class="avatar">SB</div>
+                <div class="associate-name">Sirisanjana B</div>
+                <div class="associate-role">Python + CSP</div>
+            </div>
+
+            <div class="associate-card">
+                <div class="avatar">SK</div>
+                <div class="associate-name">Shashank Kadasani</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+
+            <div class="associate-card">
+                <div class="avatar">SP</div>
+                <div class="associate-name">Siriki Praveen</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+
+            <div class="associate-card">
+                <div class="avatar">BC</div>
+                <div class="associate-name">Bharath Chandra</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+
+            <div class="associate-card">
+                <div class="avatar">MM</div>
+                <div class="associate-name">Manoj M</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+            <div class="associate-card">
+                <div class="avatar">SK</div>
+                <div class="associate-name">Sai Kiran</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+            <div class="associate-card">
+                <div class="avatar">SS</div>
+                <div class="associate-name">Sakshi Shelar</div>
+                <div class="associate-role">Java + CSP</div>
+            </div>
+            <div class="associate-card">
+                <div class="avatar">MS</div>
+                <div class="associate-name">Mudrika Sharma</div>
+                <div class="associate-role">Python + CSP</div>
+            </div>
+
+        </div>
+
+        <footer>
+            Wishing all associates a successful and exciting journey ahead!
+        </footer>
+
+    </div>
+
+</body>
+</html>
